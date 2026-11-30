@@ -1,0 +1,17 @@
+SWYNEX Technologies – Task 2 EDA insights
+
+1. Category concentration: Electronics generated ₹756,669,214, approximately 91.5% of total sales, despite accounting for 4,981 orders. This category is the largest sales contributor.
+
+2. Top product: Laptop recorded the highest product-level sales at ₹330,490,314, around 40.0% of all sales. Product value, not just order count, strongly influences revenue contribution.
+
+3. Geographic spread: Nashik led the listed cities with ₹109,221,326 in sales, followed by Delhi and Pune. Aurangabad recorded ₹91,020,035. The Unknown city group accounts for 150 orders and should be reviewed for better location completeness.
+
+4. Channel balance: Store, Mobile App and Online contributed 3,367, 3,297 and 3,336 orders respectively. The order counts are relatively balanced, so no single channel dominates order volume.
+
+5. Order status mix: Paid, Pending, Delivered and Cancelled statuses are each close to one quarter of records (Paid 25.25%, Pending 25.02%, Delivered 24.90%, Cancelled 24.83%). Cancelled orders should be separated from fulfilled sales when evaluating realized business performance.
+
+6. Outlier / skew observation: Using the 1.5×IQR rule, 808 orders have Sales_Amount above ₹267,976. These high-value observations explain part of the gap between mean and median and merit validation, not automatic deletion.
+
+7. Time-series caution: The dataset ends on 13 Oct 2026, so October 2026 is a partial month. Also, the 81 records dated 01 Jan 2025 may reflect Task 1 date imputation; monthly comparisons should be interpreted with these limitations.
+
+Dataset: 10000 rows x 11 columns; total Sales_Amount ₹826,688,783.
